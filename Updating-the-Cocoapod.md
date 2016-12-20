@@ -1,7 +1,3 @@
-Welcome to the deepstream.io-client-ios wiki!
-
-# Updating the Cocoapod
-
 The DeepstreamIO Cocoapod depends on the transpiled Java codeo from [deepstream.io-client-java](https://github.com/deepstreamIO/deepstream.io-client-java).
 
 ## Prepare Objective-C package
