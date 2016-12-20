@@ -13,8 +13,6 @@ To generate html documentation for this repo please follow these steps:
 
     ```appledoc ~/swift/AppledocSettings.plist --output <path-to-output-to> <root-of-transpiled-files>```
 
-For example
-
-    ```appledoc ~/swift/AppledocSettings.plist --output ~/docs .```
+For example: ``appledoc ~/swift/AppledocSettings.plist --output ~/docs ./build/j2objcOutputs/src/main/objc``
 
 *Note:* Be sure to pass the input directory as the transpiled files only.
