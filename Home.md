@@ -61,7 +61,7 @@ Please follow these steps:
 4. Take the release and push the changes to Github
 
     ```$ git add -A && git commit -m "Release X.Y.Z."
-       $ git tag 'X.Y.Z`
+       $ git tag 'X.Y.Z'
        $ git push --tags```
 
 5. Update the Cocoapod Trunk
