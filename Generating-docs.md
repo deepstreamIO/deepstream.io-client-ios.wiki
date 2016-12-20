@@ -11,10 +11,10 @@ To generate html documentation for this repo please follow these steps:
    
 3. Generate the docs
 
-    ```appledoc --output <path-to-output-to> <root-of-transpiled-files>```
+    ```appledoc ~/swift/AppledocSettings.plist --output <path-to-output-to> <root-of-transpiled-files>```
 
 For example
 
-    ```appledoc --output ~/docs .```
+    ```appledoc ~/swift/AppledocSettings.plist --output ~/docs .```
 
 *Note:* Be sure to pass the input directory as the transpiled files only.
