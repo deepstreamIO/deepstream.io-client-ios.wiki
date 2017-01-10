@@ -52,7 +52,7 @@ Please follow these steps:
 
 3. Check the Cocoapod is valid
 
-    ```$ pod lib lint```
+    ```$ pod spec lint```
 
 4. Take the release and push the changes to Github
 
