@@ -62,7 +62,7 @@ Please follow these steps:
 
 5. Update the Cocoapod Trunk
 
-    ```$pod trunk push DeepstreamIO.podspec```
+    ```$ pod trunk push DeepstreamIO.podspec```
 
 Shortly after, you should be able to build a new project with the latest Cocoapod. 
 You can validate the changes took place by visiting [this repo](https://github.com/CocoaPods/Specs/commits/master) and checking the commit history
